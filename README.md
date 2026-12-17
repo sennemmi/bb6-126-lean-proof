@@ -1,5 +1,7 @@
 # A second start of a six-state renewal machine
 
+> **Prior-art note:** After preparing this package, a prior independent Lean 4.19.0 proof using the same cyclic relabeling and 230-step entry into `D400.recurrence` was found at [hugolikesC/BB6-research#1](https://github.com/hugolikesC/BB6-research/issues/1) (posted 2026-12-15 by `@mcyydsalt-max`). This repository is kept as an independent Lean 4.16.0 verification and replay only, with no claim of priority.
+
 **Decision: never halts from the blank, two-sided tape.** The machine is
 `1RB0RF_1LC1LF_1RD1LC_---1RE_0RC1RF_1RA0LB`, one-based line 126 of the
 [515 list](https://wiki.bbchallenge.org/w/images/0/07/BB6_holdouts_515.txt),
